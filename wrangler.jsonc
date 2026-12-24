@@ -1,6 +1,18 @@
 {
   "name": "personal-website",
   "compatibility_date": "2026-12-24",
+  "workers_dev": true,
+  "preview_urls": true,
+  "routes": [
+    {
+      "pattern": "mariomach.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.mariomach.com",
+      "custom_domain": true
+    }
+  ],
   "assets": {
     "directory": "./out",
     "not_found_handling": "404-page",
